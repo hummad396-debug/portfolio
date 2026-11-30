@@ -1,0 +1,12 @@
+# Sensitive & local deployment files (never commit tokens)
+deploy.md
+.env
+.env.*
+*.pem
+*.key
+*.log
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+

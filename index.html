@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Ammad — Web &amp; App Developer</title>
+  <meta name="description" content="Muhammad Ammad — Building fast, thoughtful web platforms and cross-platform mobile apps from architecture to launch.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,500;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Muhammad Ammad home">
+        <span class="brand-mark" aria-hidden="true">MA</span>
+        <span class="brand-text">
+          <strong>Muhammad Ammad</strong>
+          <small>Web &amp; App Developer</small>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+        <span class="nav-toggle-bar" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#stack" class="nav-link">Tech Stack</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Get in Touch</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section id="top" class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open for select freelance builds &amp; product collaborations</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building fast, thoughtful <em>web platforms</em> and cross-platform mobile apps.
+          </h1>
+
+          <p class="hero-lead">
+            From architecture to launch — shipping clean, resilient software across Full-Stack Web Applications, Cross-Platform Mobile Apps, and Developer Tools.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">Explore Projects</a>
+            <a href="#contact" class="btn btn-secondary">Start a Conversation</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Developer summary">
+          <div class="hero-card-head">
+            <span class="mono-label">Developer Profile</span>
+            <span class="mono-label">2024 — 2026</span>
+          </div>
+          <dl class="profile-list">
+            <div class="profile-row">
+              <dt>Name</dt>
+              <dd>Muhammad Ammad</dd>
+            </div>
+            <div class="profile-row">
+              <dt>Focus</dt>
+              <dd>Full-Stack Web · Mobile · Tools</dd>
+            </div>
+            <div class="profile-row">
+              <dt>Email</dt>
+              <dd><a href="mailto:hummad396@gmail.com" class="inline-link">hummad396@gmail.com</a></dd>
+            </div>
+            <div class="profile-row">
+              <dt>Availability</dt>
+              <dd>Freelance &amp; Product Collabs</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section section-alt">
+      <div class="container about-grid">
+        <div>
+          <p class="section-kicker">01 / About</p>
+          <h2 class="section-title">Clean architecture that stays out of the user's way.</h2>
+        </div>
+        <div class="about-body">
+          <p>
+            I'm <strong>Muhammad Ammad</strong>, a web and mobile app developer focused on shipping clean, resilient software. Whether it's a responsive React/Next.js web app or a native-feeling Flutter mobile product, I care about snappy interactions, maintainable architecture, and interfaces that stay out of the user's way.
+          </p>
+          <div class="focus-tags" aria-label="Primary focus areas">
+            <span class="tag">Full-Stack Web Applications</span>
+            <span class="tag">Cross-Platform Mobile Apps</span>
+            <span class="tag">Developer Tools</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Apps & Side Projects -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">02 / Featured Apps &amp; Side Projects</p>
+            <h2 class="section-title">Selected Builds</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter projects by platform">
+            <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (4)</button>
+            <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">Mobile</button>
+            <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">Web</button>
+            <button type="button" class="filter-btn" data-filter="tools" aria-pressed="false">Productivity &amp; Tools</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <!-- 1. PulseTrack -->
+          <article class="project-card" data-category="mobile">
+            <div class="project-top">
+              <span class="mono-label">01 · iOS &amp; Android (Flutter)</span>
+              <span class="year-badge">2026</span>
+            </div>
+            <h3 class="project-title">PulseTrack — Personal Habit &amp; Focus Mobile App</h3>
+            <p class="project-desc">
+              A lightweight offline-first habit tracker and Pomodoro focus timer with local SQLite sync, streak heatmaps, and zero-account onboarding.
+            </p>
+            <p class="project-highlight">
+              <strong>Highlight:</strong> 4.8★ rating across 1,400+ active testers; &lt;120ms cold start.
+            </p>
+            <ul class="stack-list" aria-label="PulseTrack tech stack">
+              <li>Flutter</li>
+              <li>Dart</li>
+              <li>SQLite</li>
+              <li>Riverpod</li>
+            </ul>
+          </article>
+
+          <!-- 2. DeskFlow -->
+          <article class="project-card" data-category="web tools">
+            <div class="project-top">
+              <span class="mono-label">02 · Web App (Next.js)</span>
+              <span class="year-badge">2025</span>
+            </div>
+            <h3 class="project-title">DeskFlow — Real-Time Kanban &amp; Sprint Workspace</h3>
+            <p class="project-desc">
+              A keyboard-first project board built for small engineering teams, featuring optimistic updates, Markdown issue specs, and instant command-palette navigation.
+            </p>
+            <p class="project-highlight">
+              <strong>Highlight:</strong> Sub-50ms optimistic UI updates with real-time WebSocket sync.
+            </p>
+            <ul class="stack-list" aria-label="DeskFlow tech stack">
+              <li>Next.js</li>
+              <li>TypeScript</li>
+              <li>Tailwind CSS</li>
+              <li>Supabase</li>
+            </ul>
+          </article>
+
+          <!-- 3. CartCraft -->
+          <article class="project-card" data-category="web mobile">
+            <div class="project-top">
+              <span class="mono-label">03 · Web &amp; Mobile (React Native + Node.js)</span>
+              <span class="year-badge">2025</span>
+            </div>
+            <h3 class="project-title">CartCraft — Headless Mobile Commerce Kit</h3>
+            <p class="project-desc">
+              An open-source starter kit for boutique storefronts with Stripe checkout, instant search indexing, and a shared component library across web and iOS/Android.
+            </p>
+            <p class="project-highlight">
+              <strong>Highlight:</strong> 620+ GitHub stars and adopted by 18+ indie shops.
+            </p>
+            <ul class="stack-list" aria-label="CartCraft tech stack">
+              <li>React Native</li>
+              <li>TypeScript</li>
+              <li>Node.js</li>
+              <li>PostgreSQL</li>
+            </ul>
+          </article>
+
+          <!-- 4. MarkNote -->
+          <article class="project-card" data-category="web tools">
+            <div class="project-top">
+              <span class="mono-label">04 · Web &amp; Desktop PWA</span>
+              <span class="year-badge">2024</span>
+            </div>
+            <h3 class="project-title">MarkNote — Minimalist Markdown Knowledge Base</h3>
+            <p class="project-desc">
+              A distraction-free Markdown editor with bi-directional wiki links, instant full-text search, and local-first <code>.md</code> file export.
+            </p>
+            <p class="project-highlight">
+              <strong>Highlight:</strong> 100% offline-capable with zero server lock-in.
+            </p>
+            <ul class="stack-list" aria-label="MarkNote tech stack">
+              <li>React</li>
+              <li>Vite</li>
+              <li>IndexedDB</li>
+              <li>CodeMirror</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Core Tech Stack -->
+    <section id="stack" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-kicker">03 / Core Tech Stack</p>
+            <h2 class="section-title">Tools &amp; Technologies</h2>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h3>Web Frontend</h3>
+            <p>React, Next.js, TypeScript, Tailwind CSS, Vite</p>
+          </div>
+          <div class="stack-card">
+            <h3>Mobile Apps</h3>
+            <p>Flutter, Dart, React Native, Expo</p>
+          </div>
+          <div class="stack-card">
+            <h3>Backend &amp; Data</h3>
+            <p>Node.js, PostgreSQL, Supabase, Firebase, REST &amp; GraphQL</p>
+          </div>
+          <div class="stack-card">
+            <h3>Tooling &amp; Craft</h3>
+            <p>Git, Docker, GitHub Actions, Figma-to-Code</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ (Pure HTML5 <details>) -->
+    <section id="faq" class="section">
+      <div class="container faq-layout">
+        <div>
+          <p class="section-kicker">04 / Collaboration FAQ</p>
+          <h2 class="section-title">How I work with teams</h2>
+          <p class="muted-copy">
+            Quick answers about timelines, stack choices, and freelance product builds.
+          </p>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary>What types of projects do you take on?</summary>
+            <p>
+              Full-stack web applications, cross-platform iOS/Android mobile apps in Flutter or React Native, and focused developer tools—from initial architecture through launch.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>Can you collaborate with an existing design or engineering team?</summary>
+            <p>
+              Yes. I regularly work alongside product designers (Figma-to-Code) and backend teams using Git, Docker, and GitHub Actions workflows.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>What is the fastest way to reach out?</summary>
+            <p>
+              Send your project scope, timeline, or a quick note to <a href="mailto:hummad396@gmail.com" class="inline-link">hummad396@gmail.com</a> or use the inquiry form below.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get in Touch -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="section-kicker">05 / Get in Touch</p>
+          <h2 class="section-title">Let's build something resilient.</h2>
+          <p class="muted-copy">
+            Have an app idea, a web product to ship, or a side project to collaborate on? Reach out anytime with project scope, timeline, or just to say hello.
+          </p>
+
+          <div class="contact-box">
+            <span class="mono-label">Direct Email</span>
+            <a href="mailto:hummad396@gmail.com" class="contact-email">hummad396@gmail.com</a>
+            <button type="button" class="btn btn-secondary" id="copy-email-btn">Copy Email Address</button>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="sender-name">Your Name</label>
+            <input type="text" id="sender-name" name="name" placeholder="e.g. Sarah Khan" autocomplete="name" required>
+            <span class="field-error" id="error-name" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="sender-email">Email Address</label>
+            <input type="email" id="sender-email" name="email" placeholder="you@example.com" autocomplete="email" required>
+            <span class="field-error" id="error-email" role="alert"></span>
+          </div>
+
+          <div class="form-field">
+            <label for="project-type">Project Focus</label>
+            <select id="project-type" name="focus">
+              <option value="Full-Stack Web Application">Full-Stack Web Application</option>
+              <option value="Cross-Platform Mobile App">Cross-Platform Mobile App</option>
+              <option value="Developer Tool / Side Project">Developer Tool / Side Project</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="project-message">Project Scope &amp; Timeline</label>
+            <textarea id="project-message" name="message" rows="4" placeholder="Tell me what you're building, target platform, and timeline..." required></textarea>
+            <span class="field-error" id="error-message" role="alert"></span>
+          </div>
+
+          <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+
+          <button type="submit" class="btn btn-primary btn-full">Send Inquiry</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Muhammad Ammad · Web &amp; App Developer</p>
+      <div class="footer-links">
+        <a href="#top" class="footer-link">Back to top</a>
+        <a href="mailto:hummad396@gmail.com" class="footer-link">hummad396@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
+
